@@ -1,0 +1,72 @@
+name: Report a bug
+description: Tell us about something in XLTab that is broken or behaving unexpectedly.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem. This issue tracker is public.
+
+        **Never post passwords, keys, tokens, or private workbook data.** Redact names, amounts, email addresses, file paths, customer data, and anything confidential from screenshots and attachments.
+
+        **Security or privacy concern?** Do not open a public issue. Email **support@nimansoftware.com** instead.
+
+        **No GitHub account?** Email **support@nimansoftware.com** instead.
+  - type: input
+    id: version
+    attributes:
+      label: XLTab version
+      description: Open XLTab and copy the version number if you can. Write "not sure" if you cannot find it.
+      placeholder: "Example: 1.16.1"
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the problem in plain language. Include exact error text if XLTab showed one.
+      placeholder: "Example: When I search this folder, XLTab stops at 40% and shows..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect instead?
+      description: Tell us what you thought XLTab should do.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the smallest set of steps that makes the problem happen again.
+      placeholder: |
+        1. Open XLTab
+        2. Choose Tools → Search across files
+        3. Select this kind of folder or file...
+        4. Search for...
+    validations:
+      required: true
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: How often does it happen?
+      options:
+        - Every time
+        - Sometimes
+        - Only once so far
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: files-context
+    attributes:
+      label: Workbook and system context
+      description: Do not attach private workbooks. Useful details include workbook type (.xlsx, .xlsm, .xls, .csv), approximate size, whether files are in OneDrive/Dropbox/network storage, Windows version, and whether the workbook is protected or very large.
+      placeholder: "Example: .xlsx files, about 20 MB each, stored locally on Windows 11..."
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or recordings
+      description: Optional. Add redacted screenshots only if they help. Remove private workbook contents, names, amounts, paths, email addresses, passwords, keys, and customer data before uploading.

@@ -1,0 +1,45 @@
+name: Request a feature
+description: Suggest a new XLTab feature or improvement.
+title: "[Feature]: "
+labels: ["feature request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting an improvement. This issue tracker is public.
+
+        **Never post passwords, keys, tokens, or private workbook data.** Redact names, amounts, email addresses, file paths, customer data, and anything confidential from screenshots and attachments.
+
+        **Security or privacy concern?** Do not open a public issue. Email **support@nimansoftware.com** instead.
+
+        **No GitHub account?** Email **support@nimansoftware.com** instead.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+      description: Describe the spreadsheet work or workflow that is difficult today. Focus on the problem rather than only the button or menu you imagine.
+      placeholder: "Example: I compare monthly exports from several regions and spend a lot of time..."
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you like XLTab to do?
+      description: Describe the outcome you want. A concrete example is more useful than a long specification.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What do you do today?
+      description: Optional. Tell us whether you use Excel, another tool, manual steps, or an XLTab workaround.
+  - type: textarea
+    id: examples
+    attributes:
+      label: Example files or screenshots
+      description: Optional. Do not upload private workbooks. If you share screenshots or examples, redact private data first.
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: Optional. For example, how often you hit this problem, how many files are involved, or whether it blocks important work.
